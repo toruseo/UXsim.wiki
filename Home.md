@@ -1,5 +1,3 @@
-Welcome to the UXsim wiki!
-
 This page showcases works using UXsim.
 Please feel free to edit!
 
