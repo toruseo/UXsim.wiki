@@ -1,7 +1,7 @@
 This page showcases works using UXsim.
 Please feel free to edit!
 
-For the technical reference, please see the [external site](https://toruseo.jp/UXsim/docs/).
+For the technical reference, please see the [external site](https://toruseo.jp/UXsim/docs/) ([backup link](https://toruseo.github.io/UXsim/docs/)).
 
 ## Academic Publications
 
