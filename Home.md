@@ -1,7 +1,7 @@
 This page showcases works using UXsim.
 Please feel free to edit!
 
-For the technical reference, please see the [external site](https://toruseo.jp/UXsim/docs/) ([backup link](https://toruseo.github.io/UXsim/docs/)).
+For the technical reference, please see the [documentation site](https://toruseo.jp/UXsim/docs/).
 
 ## Academic Publications
 
@@ -9,3 +9,4 @@ List of known publications in chronological order (from earlier to latest). Bibl
 
 - Iizuka, K. (2024). Passenger-oriented distributed traffic signal control in the era of ridesharing, Master thesis, Tokyo Institute of Technology.
 - Cheng, C. A., Nie, A., & Swaminathan, A. (2024). Trace is the New AutoDiff--Unlocking Efficient Optimization of Computational Workflows. arXiv preprint arXiv:2406.16218. https://doi.org/10.48550/arXiv.2406.16218 https://microsoft.github.io/Trace/
+- Iizuka, K. and Seo, T. (2024). [Passenger-oriented distributed traffic signal control using dynamic programming with vehicle queue spillback and waiting time constraints](https://doi.org/10.1007/s13177-024-00418-z). International Journal of Intelligent Transportation Systems Research
