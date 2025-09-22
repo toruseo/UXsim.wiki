@@ -7,6 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available.
 
+1. Fuad, Muhammad Riza Tanwirul (2025): System Optimal Traffic Management: Integrating Dynamic Vehicle Routing and Signal Control with Mean Field Q-Learning, Master thesis, Institute of Science Tokyo.
 1. Hoorn, C. E. (2025). [Optimalisation of intersection signal phasing with Wi-Fi CSI](https://essay.utwente.nl/107437/), Bachelor's thesis, University of Twente.
 1. Alihan Hüyük, Finale Doshi-Velez (2025). [Strategically Linked Decisions in Long-Term Planning and Reinforcement Learning](https://arxiv.org/abs/2505.16833), arXiv preprint arXiv:2505.16833  
 1. Nguyen, D. T., Slavakis, K., & Pados, D. (2025). [Imputation of time-varying edge flows in graphs by multilinear kernel regression and manifold learning](https://doi.org/10.1016/j.sigpro.2025.110077). Signal Processing, 110077.
