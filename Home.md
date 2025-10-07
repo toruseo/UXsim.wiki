@@ -7,6 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available.
 
+1. Voloch, N., Penkar, N., & Tordjman, G. (2025). [Estimating Accurate Traffic Time by Smart Simulative Route Predictions](https://doi.org/10.1007/978-3-032-06164-5_1). In Conference on e-Business, e-Services and e-Society (pp. 3-15). Cham: Springer Nature Switzerland.
 1. Duc Thien Nguyen, Konstantinos Slavakis, Eleftherios Kofidis, Dimitris Pados (2025) [Kernel Regression of Multi-Way Data via Tensor Trains with Hadamard Overparametrization: The Dynamic Graph Flow Case](https://doi.org/10.36227/techrxiv.175886181.15513914/v1). TechRxiv.
 1. Fuad, Muhammad Riza Tanwirul (2025): System Optimal Traffic Management: Integrating Dynamic Vehicle Routing and Signal Control with Mean Field Q-Learning, Master thesis, Institute of Science Tokyo.
 1. Hoorn, C. E. (2025). [Optimalisation of intersection signal phasing with Wi-Fi CSI](https://essay.utwente.nl/107437/), Bachelor's thesis, University of Twente.
