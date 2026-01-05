@@ -7,7 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available.
 
-1. Nguyen, D. T., Slavakis, K., & Pados, D. (2025). Estimating dynamic graph flows with kernel models and Hadamard-structured Riemannian constraints. In IEEE 2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) (pp. 1538-1543). 
+1. Nguyen, D. T., Slavakis, K., & Pados, D. (2025). [Estimating dynamic graph flows with kernel models and Hadamard-structured Riemannian constraints](https://doi.org/10.1109/APSIPAASC65261.2025.11249158). In IEEE 2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) (pp. 1538-1543). 
 1. Bibek Poudel, Weizi Li (2025). [Learning to Design City-scale Transit Routes](https://doi.org/10.48550/arXiv.2512.19767), arXiv preprint arXiv:2512.19767. 
 1. Voloch, N., Penkar, N., & Tordjman, G. (2025). [Estimating Accurate Traffic Time by Smart Simulative Route Predictions](https://doi.org/10.1007/978-3-032-06164-5_1). In Conference on e-Business, e-Services and e-Society (pp. 3-15). Cham: Springer Nature Switzerland.
 1. Duc Thien Nguyen, Konstantinos Slavakis, Eleftherios Kofidis, Dimitris Pados (2025) [Kernel Regression of Multi-Way Data via Tensor Trains with Hadamard Overparametrization: The Dynamic Graph Flow Case](https://doi.org/10.36227/techrxiv.175886181.15513914/v1). TechRxiv.
