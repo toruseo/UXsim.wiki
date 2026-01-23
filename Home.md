@@ -7,7 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available.
 
-1. Nguyen, D. T., Slavakis, K., & Pados, D. (2025). [Estimating dynamic graph flows with kernel models and Hadamard-structured Riemannian constraints](https://doi.org/10.1109/APSIPAASC65261.2025.11249158). In IEEE 2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) (pp. 1538-1543). 
+1. Nguyen, D. T., Slavakis, K., & Pados, D. (2025). [Estimating dynamic graph flows with kernel models and Hadamard-structured Riemannian constraints](https://doi.org/10.1109/APSIPAASC65261.2025.11249158). In 2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) (pp. 1538-1543). 
 1. Bibek Poudel, Weizi Li (2025). [Learning to Design City-scale Transit Routes](https://doi.org/10.48550/arXiv.2512.19767), arXiv preprint arXiv:2512.19767. 
 1. Voloch, N., Penkar, N., & Tordjman, G. (2025). [Estimating Accurate Traffic Time by Smart Simulative Route Predictions](https://doi.org/10.1007/978-3-032-06164-5_1). In Conference on e-Business, e-Services and e-Society (pp. 3-15). Cham: Springer Nature Switzerland.
 1. Duc Thien Nguyen, Konstantinos Slavakis, Eleftherios Kofidis, Dimitris Pados (2025) [Kernel Regression of Multi-Way Data via Tensor Trains with Hadamard Overparametrization: The Dynamic Graph Flow Case](https://doi.org/10.36227/techrxiv.175886181.15513914/v1). TechRxiv.
@@ -19,7 +19,7 @@ List of known publications in reverse chronological order (from latest to earlie
 1. Fujikawa, Yoshiki (2025), Experimental analysis of the scaling law for traffic jam size in mesoscopic traffic flow model, Master’s thesis, Institute of Science Tokyo. (in Japanese)
 1. Ter Hoeven, E. (2024). [When do autonomous vehicles solve or exacerbate different urban mobility problems?](https://repository.tudelft.nl/record/uuid:eacc600e-4a9a-44c8-885b-7cb7d69fb939), Master’s thesis, Delft University of Technology.
 1. Hiroyuki Ishida, Yuma Taguchi, Takashi Machida (2024). Development of a crowd control and evaluation system based on pedestrian flow prediction, The 22nd ITS Symposium. (in Japanese)
-1. Iizuka, K. and Seo, T. (2024). [Passenger-oriented distributed traffic signal control using dynamic programming with vehicle queue spillback and waiting time constraints](https://doi.org/10.1007/s13177-024-00418-z). International Journal of Intelligent Transportation Systems Research
+1. Iizuka, K. and Seo, T. (2024). [Passenger-oriented distributed traffic signal control using dynamic programming with vehicle queue spillback and waiting time constraints](https://doi.org/10.1007/s13177-024-00418-z). International Journal of Intelligent Transportation Systems Research, Vol. 22, pp. 579-602.
 1. Cheng, C. A., Nie, A., & Swaminathan, A. (2024) [Trace is the Next AutoDiff: Generative Optimization with Rich Feedback, Execution Traces, and LLMs](https://neurips.cc/virtual/2024/poster/93431). NeurIPS.
 1. Cheng, C. A., Nie, A., & Swaminathan, A. (2024). [Trace is the New AutoDiff--Unlocking Efficient Optimization of Computational Workflows](https://doi.org/10.48550/arXiv.2406.16218). arXiv preprint arXiv:2406.16218. 
 1. Iizuka, K. (2024). Passenger-oriented distributed traffic signal control in the era of ridesharing, Master thesis, Tokyo Institute of Technology.
