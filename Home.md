@@ -25,4 +25,4 @@ List of known publications in reverse chronological order (from latest to earlie
 1. (Cheng, C. A., Nie, A., & Swaminathan, A. (2024). [Trace is the New AutoDiff--Unlocking Efficient Optimization of Computational Workflows](https://doi.org/10.48550/arXiv.2406.16218). arXiv preprint arXiv:2406.16218. )
 1. Iizuka, K. (2024). Passenger-oriented distributed traffic signal control in the era of ridesharing, Master thesis, Tokyo Institute of Technology.
 
-* References enclosed in parentheses are, in principle, those for which a formally published version of essentially the same content appears later in the list (e.g., an arXiv preprint and its corresponding journal publication; however, I have not closely examined the differences, so they are retained here as listed).
+Note: References enclosed in parentheses are, in principle, those for which a formally published version of essentially the same content appears later in the list (e.g., an arXiv preprint and its corresponding journal publication; however, I have not closely examined the differences, so they are retained here as listed).
