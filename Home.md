@@ -7,6 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available. This list is mainly updated by Google Scholar citation notification with manual confirmation.
 
+1. Niu, C., Loo, B. P., & Xu, J. (2026). [How does autonomous ride-hailing pricing shape modal shifts and travel equity?](https://doi.org/10.1016/j.jtrangeo.2026.104676). Journal of Transport Geography, 134, 104676.
 1. Koichiro Iwaoka (2026). [A Study on Prevention Control of Bi-directionally Occurred Gridlock on a Single Grid Network](https://www.jstage.jst.go.jp/article/jste/12/2/12_A_46/_article/-char/en), JSTE Journal of Traffic Engineering, Vol. 12, Issue 2, pp. A_46-A_53. (in Japanese)
 1. Nguyen, D. T., Slavakis, K., & Pados, D. (2025). [Estimating dynamic graph flows with kernel models and Hadamard-structured Riemannian constraints](https://doi.org/10.1109/APSIPAASC65261.2025.11249158). In 2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) (pp. 1538-1543). 
 1. Bibek Poudel, Weizi Li (2025). [Learning to Design City-scale Transit Routes](https://doi.org/10.48550/arXiv.2512.19767), arXiv preprint arXiv:2512.19767. 
