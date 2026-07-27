@@ -7,6 +7,8 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available. This list is mainly updated by Google Scholar citation notification with manual confirmation.
 
+1. Nguyen, D. T., Slavakis, K., Kofidis, E., & Pados, D. (2026). [Kernel Regression with Tensor Trains and Hadamard Overparameterization](https://doi.org/10.48550/arXiv.2607.17390). arXiv preprint arXiv:2607.17390.
+1. Yuhei NARAI, Hideaki TAMAI (2026). [Bayesian Optimization for Highway Work Zone Scheduling with Traffic Flow Simulation](https://doi.org/10.11517/pjsai.JSAI2026.0_5H2OS18a05), The 40th Annual Conference of the Japanese Society for Artificial Intelligence
 1. Bibek Poudel, Sai Swaminathan, Weizi Li (2026). [AlphaTransit: Learning to Design City-scale Transit Routes](https://doi.org/10.48550/arXiv.2605.28730), arXiv preprint arXiv:2605.28730. 
 1. Nguyen, D. T., Slavakis, K., Kofidis, E., & Pados, D. (2026). [Kernel Regression via Tensor Trains with Hadamard Overparametrization and Imputation of Dynamic Graph Edge Flows](https://doi.org/10.1109/ICASSP55912.2026.11464933). In ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) (pp. 341-345).
 1. Niu, C., Loo, B. P., & Xu, J. (2026). [How does autonomous ride-hailing pricing shape modal shifts and travel equity?](https://doi.org/10.1016/j.jtrangeo.2026.104676). Journal of Transport Geography, 134, 104676.
