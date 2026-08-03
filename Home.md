@@ -7,6 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest), including bibliographic information and URLs where available. This list is mainly updated by Google Scholar citation notification with manual confirmation.
 
+1. Lou, X., Huang, Z., Yang, H., Wang, Y., Papageorgiou, M., & Zheng, P. (2026). [A Vessel-Aware Graph Neural Network Framework for Port Motorway Traffic State Estimation](https://doi.org/10.3390/su18157735). Sustainability, 18(15), 7735.
 1. Nguyen, D. T., Slavakis, K., Kofidis, E., & Pados, D. (2026). [Kernel Regression with Tensor Trains and Hadamard Overparameterization](https://doi.org/10.48550/arXiv.2607.17390). arXiv preprint arXiv:2607.17390.
 1. Yuhei NARAI, Hideaki TAMAI (2026). [Bayesian Optimization for Highway Work Zone Scheduling with Traffic Flow Simulation](https://doi.org/10.11517/pjsai.JSAI2026.0_5H2OS18a05), The 40th Annual Conference of the Japanese Society for Artificial Intelligence
 1. Bibek Poudel, Sai Swaminathan, Weizi Li (2026). [AlphaTransit: Learning to Design City-scale Transit Routes](https://doi.org/10.48550/arXiv.2605.28730), arXiv preprint arXiv:2605.28730. 
