@@ -7,6 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest). This list is mainly updated by Google Scholar citation notification with manual confirmation.
 
+1. Orlanski, G., Zhang, A. L., Trost, A., Chen, V. S., Sala, F., Albarghouthi, A., & Schmidt, L. (2026). [Can Agents Design Libraries for Agents?](https://doi.org/10.48550/arXiv.2609.36730). arXiv preprint arXiv:2609.36730.
 1. Burzacchi, A., & Pistore, M. (2026). [Evaluating Impacts of Traffic Regulations in Complex Mobility Systems Using Scenario-Based Simulations](https://doi.org/10.1016/j.tranpol.2026.104381), Transport Policy, 189, 104381.
 1. Ishida, H., Taguchi, Y., Ishii, Y., Machida, T., & Yoshioka, A. (2026). [Pedestrian Flow Design and Evaluation for Large-Scale Outdoor Events Using Location Data](https://doi.org/10.1109/BigDataService70481.2026.00043). In 2026 IEEE 12th International Conference on Big Data Computing Service and Machine Learning Applications (BigDataService) (pp. 206-210). IEEE.
 1. Lou, X., Huang, Z., Yang, H., Wang, Y., Papageorgiou, M., & Zheng, P. (2026). [A Vessel-Aware Graph Neural Network Framework for Port Motorway Traffic State Estimation](https://doi.org/10.3390/su18157735). Sustainability, 18(15), 7735.
