@@ -7,6 +7,8 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest). This list is mainly updated by Google Scholar citation notification with manual confirmation.
 
+1. Goto, H. & Iwaoka, K. (2026), Position-Dependence and Dynamic Selectivity of Topological Cycles in Urban Gridlock: A Characterisation via Discrete
+Helmholtz–Hodge Decomposition and the Effective Betti Number, The 24nd ITS Symposium. (in Japanese)
 1. Larrivain, D., Yang, S., & Hasselbring, W. (2026). [Visualizing Python Software Structures via Dynamic and Static Analysis With the Kieker Framework](https://doi.org/10.14279/eceasst.v86.1.2780). Electronic Communications of the EASST, 86(1).
 1. Zheng, B. L., Wei, F. F., & Chen, W. N. (2026). [Surrogate-Assisted Fictitious Play for EV Charging Station Pricing Game](https://doi.org/10.1109/IJCNN69854.2026.11729225). In 2026 International Joint Conference on Neural Networks (IJCNN) (pp. 1-6). IEEE.
 1. Iwaoka, K. (2026). [A Study on Prevention Control of Gridlock on a Rectangle Network](https://doi.org/10.14954/jsteconfproc.46.0_312), Proceedings of the Conference of Japan Society of Traffic Engineers, 46, 312-316
