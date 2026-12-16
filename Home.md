@@ -7,6 +7,7 @@ For the technical reference, please see the [documentation site](https://toruseo
 
 List of known publications in reverse chronological order (from latest to earliest). This list is mainly updated by Google Scholar citation notification with manual confirmation.
 
+1. Goto, H., & Iwaoka, K. (2026). [Position-Dependence and Dynamic Selectivity of Topological Cycles in Urban Gridlock: A Characterisation via Discrete Helmholtz–Hodge Decomposition and the Effective Betti Number](https://doi.org/10.1007/s13177-026-00766-y). International Journal of Intelligent Transportation Systems Research. Vol. 25, No. 29.
 1. Nguyen, D. T., Slavakis, K., Kofidis, E., & Pados, D. (2026). [Kernel Regression with Tensor Trains and Hadamard Overparameterization](https://doi.org/10.1016/j.sigpro.2026.111029). Signal Processing.
 1. Goto, H. & Iwaoka, K. (2026), Position-Dependence and Dynamic Selectivity of Topological Cycles in Urban Gridlock: A Characterisation via Discrete
 Helmholtz–Hodge Decomposition and the Effective Betti Number, The 24nd ITS Symposium. (in Japanese)
